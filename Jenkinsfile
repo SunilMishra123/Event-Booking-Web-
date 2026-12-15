@@ -3,6 +3,7 @@ agent any
 environment {
     IMAGE_NAME = "nodeapp"
     CONTAINER_NAME = "nodeapp-container"
+    
 }
 stages {
 
